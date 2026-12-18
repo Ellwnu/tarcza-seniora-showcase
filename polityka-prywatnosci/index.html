@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Polityka prywatności – Tarcza Seniora</title>
+<style>
+:root{--bg:#F3F6F9;--card:#FFFFFF;--ink:#13293D;--ink2:#4A5B6C;--line:#D5DDE5;--accent:#1D6FB8}
+@media (prefers-color-scheme:dark){:root{--bg:#0F1A24;--card:#16232F;--ink:#E6EEF5;--ink2:#A7B6C4;--line:#2A3A49;--accent:#6FB1EC;color-scheme:dark}}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px max(16px,env(safe-area-inset-left)) 64px;}
+h1{font-size:30px;line-height:1.2;margin:0 0 8px}
+h2{font-size:22px;margin:32px 0 8px;padding-top:16px;border-top:1px solid var(--line)}
+p,ul{margin:0 0 12px}ul{padding-left:22px}li{margin-bottom:6px}
+a{color:var(--accent)}
+</style>
+</head>
+<body><main>
+<h1>Polityka prywatności aplikacji „Tarcza Seniora”</h1>
+<p>Obowiązuje od: 18 grudnia 2026</p>
+<h2>Najważniejsze w skrócie</h2>
+<ul><li>Aplikacja <strong>nie wymaga konta</strong>. Nie pytamy o imię, nazwisko, adres e-mail ani numer telefonu.</li><li>Wyniki ćwiczeń i przeczytane alerty są zapisane <strong>tylko w telefonie</strong>. Nie wysyłamy ich nigdzie.</li><li>Adres wpisany w „Sprawdź stronę” jest sprawdzany <strong>w telefonie</strong> i nigdzie nie jest wysyłany.</li><li>Aplikacja nie zawiera reklam ani narzędzi do śledzenia czy analityki.</li><li>Aplikacja łączy się z internetem tylko po to, żeby pobrać alerty i listę ostrzeżeń CERT Polska oraz — jeśli się na to zgodzisz — żeby otrzymywać powiadomienia o nowych oszustwach.</li></ul>
+<h2>Kto odpowiada za dane</h2>
+<p>Administratorem danych jest: Łukasz Wnukowski.<br>Kontakt w sprawach prywatności: <a href="mailto:tarczaseniora.kontakt@gmail.com">tarczaseniora.kontakt@gmail.com</a></p>
+<h2>Co zostaje w telefonie</h2>
+<p>Aplikacja zapisuje w pamięci telefonu:</p>
+<ul><li>wyniki ćwiczeń: które pytania padły i czy ostatnia odpowiedź była dobra,</li><li>listę przeczytanych alertów,</li><li>ostatnio pobrane alerty i listę ostrzeżeń CERT Polska, żeby działały bez internetu.</li></ul>
+<p>Te dane nie opuszczają telefonu. Nie mamy do nich dostępu. Odinstalowanie aplikacji (albo wyczyszczenie jej danych w ustawieniach telefonu) usuwa je całkowicie.</p>
+<h2>Kiedy aplikacja łączy się z internetem</h2>
+<p><strong>1. Pobieranie alertów.</strong> Aplikacja pobiera alerty o nowych oszustwach z naszego serwera. Serwer działa w usłudze Supabase, w centrum danych w Unii Europejskiej (Irlandia). Jak każde połączenie w internecie, serwer widzi przy tym adres IP telefonu i podstawowe dane techniczne zapytania. Nie łączymy ich z żadną osobą. Supabase może je przez krótki czas przechowywać w dziennikach technicznych, żeby usługa działała bezpiecznie.</p>
+<p><strong>2. Lista ostrzeżeń CERT Polska.</strong> Gdy korzystasz z funkcji „Sprawdź stronę”, aplikacja pobiera (najwyżej raz na dobę) publiczną listę niebezpiecznych stron z serwera CERT Polska (hole.cert.pl). CERT Polska widzi przy tym adres IP telefonu, tak jak przy wejściu na każdą stronę internetową. Sam adres, który sprawdzasz, nie jest nigdzie wysyłany: porównanie odbywa się w telefonie. Aplikacja nie jest powiązana z CERT Polska.</p>
+<p><strong>3. Powiadomienia (tylko po Twojej zgodzie).</strong> Aplikacja najpierw pyta, czy chcesz dostawać powiadomienia o nowych oszustwach, a potem telefon prosi o zgodę. Jeśli się zgodzisz, telefon otrzymuje <strong>token powiadomień</strong> — losowy ciąg znaków, który pozwala dostarczyć wiadomość właśnie na to urządzenie. Zapisujemy go na naszym serwerze (Supabase, UE) razem z datą zapisu. Nie łączymy go z imieniem, numerem telefonu ani wynikami ćwiczeń.</p>
+<p>Powiadomienia dostarczają: usługa Expo Push Service (650 Industries, Inc., USA) oraz Firebase Cloud Messaging (Google). Przy wysyłce przekazujemy im token i treść powiadomienia, czyli krótki tytuł alertu. Te firmy mogą przetwarzać dane poza Europejskim Obszarem Gospodarczym, na zasadach opisanych w ich politykach prywatności.</p>
+<p>Powiadomienia wyłączysz w każdej chwili w ustawieniach telefonu (Aplikacje → Tarcza Seniora → Powiadomienia). Gdy telefon przestanie przyjmować powiadomienia albo aplikacja zostanie odinstalowana, token usuwamy z serwera.</p>
+<h2>Czytanie na głos</h2>
+<p>Przycisk „Przeczytaj na głos” korzysta z syntezatora mowy wbudowanego w telefon. Aplikacja nie wysyła tekstu na nasze serwery. Działanie syntezatora zależy od ustawień telefonu i jego producenta.</p>
+<h2>Podstawa prawna</h2>
+<p>Adres IP i dane techniczne połączenia przetwarzamy na podstawie naszego prawnie uzasadnionego interesu: żeby dostarczyć alerty i zapewnić bezpieczeństwo usługi (art. 6 ust. 1 lit. f RODO). Token powiadomień przetwarzamy na podstawie Twojej zgody (art. 6 ust. 1 lit. a RODO), którą możesz wycofać, wyłączając powiadomienia.</p>
+<h2>Komu powierzamy dane</h2>
+<ul><li><strong>Supabase</strong> — serwer z alertami i tokenami powiadomień (Unia Europejska, Irlandia).</li><li><strong>Expo (650 Industries, Inc.)</strong> i <strong>Google (Firebase Cloud Messaging)</strong> — dostarczanie powiadomień, tylko jeśli się na nie zgodzisz.</li></ul>
+<p>Nie sprzedajemy danych ani nie przekazujemy ich do celów reklamowych.</p>
+<h2>Twoje prawa</h2>
+<p>Masz prawo do dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania oraz prawo do sprzeciwu. Napisz na adres podany wyżej. Masz też prawo złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych (uodo.gov.pl).</p>
+<p>Ponieważ nie znamy tożsamości osób korzystających z aplikacji, zwykle nie jesteśmy w stanie powiązać z nikim adresu IP z dzienników technicznych.</p>
+<h2>Dzieci</h2>
+<p>Aplikacja jest przeznaczona dla dorosłych, przede wszystkim dla seniorów i ich rodzin.</p>
+<h2>Zmiany polityki</h2>
+<p>Gdy dodamy nowe funkcje, np. płatną wersję Tarcza Plus, zaktualizujemy tę politykę <strong>przed</strong> ich włączeniem i zmienimy datę na górze.</p>
+</main></body>
+</html>
